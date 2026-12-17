@@ -7,6 +7,6 @@ Repositório desenvolvido durante o intensivo Jornada Python, organizado pela **
 
 Certificado referente à conclusão da Jornada Python, com carga horária de **8 horas**, concluída em **01/10/2026**.
 
-![Certificado de conclusão da Jornada Python](./certificado-jornada-python.png)
+![Certificado de conclusão da Jornada Python](./VC_JornadaPython_page-0001.jpg)
 
 [Visualizar ou baixar o certificado em PDF](./VC_JornadaPython.PDF)
