@@ -9,4 +9,4 @@ Certificado referente à conclusão da Jornada Python, com carga horária de **8
 
 ![Certificado de conclusão da Jornada Python](./VC_JornadaPython_page-0001.jpg)
 
-[Visualizar ou baixar o certificado em PDF](./VC_JornadaPython.PDF)
+
